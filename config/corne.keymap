@@ -13,7 +13,7 @@
  *      b  l  d  w  j  |  '  f  o  u  z   
  *      n  r  t  s  g  |  y  h  a  e  i   
  *      q  x  m  c  v  |  k  p  .  -  /   
-      num tab/nav spc | ret bspc sk-shift
+ *    num bspc tab/nav | ret spc sk-shift
  *
  */
 
@@ -121,14 +121,14 @@
       NOP  &kp B       &kp L       &kp D        &kp W         &kp J        &kp APOS  &kp F        &kp O        &kp U       &kp Z       NOP
       NOP  HL(LGUI,N)  HL(LALT,R)  HL(LCTRL,T)  HL(LSHFT,S)   &kp G        &kp Y     HR(LSHFT,H)  HR(LCTRL,A)  HR(LALT,E)  HR(LGUI,I)  NOP
       NOP  &kp Q       &kp X       &kp M        &kp C         &kp V        &kp K     &kp P        &kp DOT      &kp MINUS   &kp FSLH    NOP
-                                   &mo NUM      &ltb NAV TAB  &kp SPACE    &kp RET   &kp BSPC     &sk LSHFT
+                                   &mo NUM      &kp BSPC      &ltb NAV TAB  &kp RET   &kp SPACE    &sk LSHFT
     >; };
 
     QWERTY { display-name = "us"; bindings = <
-      NOP  &kp Q  &kp W  &kp E  &kp R  &kp T    &kp Y     &kp U     &kp I      &kp O     &kp P      NOP
-      NOP  &kp A  &kp S  &kp D  &kp F  &kp G    &kp H     &kp J     &kp K      &kp L     &kp SEMI   NOP
-      NOP  &kp Z  &kp X  &kp C  &kp V  &kp B    &kp N     &kp M     &kp COMMA  &kp DOT   &kp FSLH   NOP
-                         &mo NUM  &ltb NAV TAB  &kp SPACE  &kp RET   &kp BSPC   &kp LSHFT
+      NOP  &kp Q  &kp W  &kp E  &kp R  &kp T    &kp Y        &kp U     &kp I      &kp O     &kp P      NOP
+      NOP  &kp A  &kp S  &kp D  &kp F  &kp G    &kp H        &kp J     &kp K      &kp L     &kp SEMI   NOP
+      NOP  &kp Z  &kp X  &kp C  &kp V  &kp B    &kp N        &kp M     &kp COMMA  &kp DOT   &kp FSLH   NOP
+                         &mo NUM  &kp BSPC  &ltb NAV TAB     &kp RET   &kp SPACE  &kp LSHFT
     >; };
 
     NAV { display-name = "nav"; bindings = <
@@ -142,7 +142,7 @@
       NOP  &kp GRAVE  &kp TILDE  &kp BSLH  &kp PIPE  &kp COLON    &kp STAR   &kp N7  &kp N8   &kp N9  &kp UNDER  NOP
       NOP  &kp LBRC   &kp LBKT   &kp LPAR  &kp LT    &kp EQUAL    &kp MINUS  &kp N4  &kp N5   &kp N6  &kp SEMI   NOP
       NOP  &kp RBRC   &kp RBKT   &kp RPAR  &kp GT    &kp PLUS     &kp N0     &kp N1  &kp N2   &kp N3  &kp COMMA  NOP
-                                 __        __        &sk LSHFT    __         __      &kp DOT
+                                 __        __        __           &kp DOT    &mo FN  __
     >; };
 
     FN { display-name = "fn"; bindings = <
